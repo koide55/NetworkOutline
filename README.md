@@ -33,9 +33,11 @@ LLM と AIエージェント、セキュリティまでを一本の線でつな�
 | `figures/fig-NN-MM.svg` | この講義のために描いた図 |
 | `figures/fig-co-*.svg` | [CompOutline](https://github.com/koide55/CompOutline)（コンピュータシステム通論）から複製した図 |
 | `tools/figs/netNN.py` | 図を描くプログラム |
+| `moodle/` | 演習を Moodle の小テストにする問題 XML と、その手順（[moodle/README.md](moodle/README.md)） |
 
 スライドの組み立ての仕組みは CompOutline のものを引き継いでいる。
 **内容を直すときは `slides/decks/lecNN.js` を直し、3つの版を書き出し直す。**
+演習の文面を直したときは、Moodle の問題 XML も作り直す。
 
 ## 作り直す
 
@@ -50,6 +52,7 @@ slides/tools/figs2png.sh           # SVG を pptx 用の PNG にする
 node slides/tools/build.js         # pptx（回番号を渡せばその回だけ）
 node slides/tools/build-html.js    # HTML
 node slides/tools/build-md.js      # Markdown
+node moodle/build-xml.js           # Moodle の問題 XML（演習とポートフォリオ）
 ```
 
 講義名は `slides/tools/kit.js`・`kit-html.js`・`build-md.js` の `COURSE` で変えられる。

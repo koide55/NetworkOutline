@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 通信工学通論（アプリケーション層編）演習
+     moodle/build-xml.js が slides/decks/lecNN.js から生成。手で直さないこと -->
+<quiz>
+  <question type="category">
+    <category><text>$course$/top/通信工学通論/第06回 LLM のしくみと API</text></category>
+    <info format="html"><text></text></info>
+  </question>
+  <question type="essay">
+    <name><text>6-1 AI 用語の入れ子</text></name>
+    <questiontext format="html"><text><![CDATA[<p>AI・機械学習・深層学習・生成AI・LLM の関係を入れ子の図で示せ。それぞれに例を1つ挙げること。</p>
+<p><em>図は、字下げで入れ子を表して文字で書いてもよい。手で描いた図の写真を添付してもよい。</em></p>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>1</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>外側から AI ⊃ 機械学習 ⊃ 深層学習 ⊃ 生成AI ⊃ LLM の順の入れ子になっている</li><li>それぞれに妥当な例が1つずつある（例：AI—囲碁AI・ルールで動く診断システム、機械学習—迷惑メールの判定、深層学習—画像認識・音声認識、生成AI—画像生成・音声合成、LLM—ChatGPT・Claude・Gemini）</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>内側の層の例を外側の層の例として挙げていない（外側だけに当てはまる例を選んでいる）</li><li>生成AI には LLM でないもの（画像生成など）もあることに触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>AI（例：）</p><p>　機械学習（例：）</p><p>　　深層学習（例：）</p><p>　　　生成AI（例：）</p><p>　　　　LLM（例：）</p>]]></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>6-2 ハルシネーションは仕組みの帰結</text></name>
+    <questiontext format="html"><text><![CDATA[<p>LLM のハルシネーションが「バグではなく仕組みの帰結」である理由を、LLM が実際に計算していることから説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>LLM は、それまでの文脈に続く次のトークンの確率を計算し、そこから選ぶことを繰り返している</li><li>事実を調べたり確かめたりする過程はなく、もっともらしい続きを作っているだけなので、もっともらしいが誤った文が出てくる</li><li>「知らない」ことを検知する仕組みがもともとないので、直せば消える実装の誤り（バグ）ではない</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>RAG・ツール利用・人による確認など、弱点を補う方法に触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>6-3 ステートレスな LLM API と料金</text></name>
+    <questiontext format="html"><text><![CDATA[<p>LLM API がステートレスであることが、会話が長くなったときの料金にどう影響するかを説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>API は前の会話を覚えていないので、アプリが毎回それまでの会話の履歴を全部送り直している</li><li>料金は入力と出力のトークン数で決まるので、会話が長くなるほど1回ごとの入力トークンが増え、料金も増える</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>1回ごとの量が伸びるので、累計はおおよそ回数の2乗で増えると見積もっている</li><li>コンテキストウィンドウの上限に触れ、要約や古い履歴を捨てるなどの工夫を挙げている</li><li>サーバ側で履歴を預かる API もあることに触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>6-4 自由な文章と JSON Schema</text></name>
+    <questiontext format="html"><text><![CDATA[<p>（実習）自由な文章で答えさせた場合と、JSON Schema で形を決めた場合の違いを、プログラムで扱う立場から説明せよ。</p>
+<p><em>実習で見た答えを、短く引用してもよい。</em></p>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>1</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>自由な文章は人には読みやすいが、表現が毎回揺れるので、どの対応を選んだか・重大度はどれかをプログラムで確実に取り出せない</li><li>JSON Schema で形（キー・型・必須項目・enum の選択肢）を決めると、ans["severity"] のように確実に取り出して、条件分岐や次の処理に使える</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>実習で見た具体的な答え（A01 など）を挙げて比べている</li><li>形が保証されても、中身（判断）が正しいとは限らないことに触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>第6回 ポートフォリオ</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>今回の問い</strong>　LLM は何をしていて、ネットワークの上でどう使われているのか。</p>
+<p>次の2点を書く。あわせて200文字以上。</p>
+<ol><li>今回の問いに、自分の言葉で答える。講義の言い回しをなぞるのではなく、自分の言葉に置き換えて書く。</li>
+<li>分からなかったこと。「分からなかった」と書いて減点することはない。どこで詰まったかを書く。</li></ol>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点が揃って200文字以上なら2点。片方だけ、または短すぎるときは1点。「分からなかったこと」の中身で減点しない。</p>
+<p>「分からなかったこと」は次の回の冒頭で取り上げる材料にする。</p>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>1. 今回の問いへの答え：</p><p></p><p>2. 分からなかったこと：</p>]]></text></responsetemplate>
+  </question>
+</quiz>

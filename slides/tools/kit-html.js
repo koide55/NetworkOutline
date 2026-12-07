@@ -74,6 +74,9 @@ function figure(name) {
 const lead = (sl) => (sl.lead ? `<p class="lead">${br(sl.lead)}</p>` : '');
 const sub = (t) => (t ? `<p class="sub">${br(t)}</p>` : '');
 const note = (t) => (t ? `<p class="note">${br(t)}</p>` : '');
+// 演習のページの下に出す提出先の一言。decks の exercisesNote で回ごとに差し替えられる
+const submitNote = (sp) => sp.exercisesNote || `解答は Moodle の小テスト「第${sp.no}回 演習」に、ポートフォリオと一緒に書いて出す。締切は1週間後。`;
+
 
 function card(head, body, accent) {
   return `<div class="card${accent ? ' acc' : ''}">
@@ -177,7 +180,7 @@ class Deck {
     if (!sp.exercises || !sp.exercises.length) return;
     const items = sp.exercises.map(([n, t]) => `
       <li><span class="ex-n">${br(n)}</span><span class="ex-t">${br(t)}</span></li>`).join('');
-    this.content('演習', `第${sp.no}回`, `<ul class="ex">${items}</ul>`);
+    this.content('演習', `第${sp.no}回`, `<ul class="ex">${items}</ul>${note(submitNote(sp))}`);
   }
 
   summarySlide() {

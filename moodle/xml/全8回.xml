@@ -1,0 +1,1010 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 通信工学通論（アプリケーション層編）演習
+     moodle/build-xml.js が slides/decks/lecNN.js から生成。手で直さないこと -->
+<quiz>
+  <question type="category">
+    <category><text>$course$/top/通信工学通論/第01回 インターネットとアプリケーション層</text></category>
+    <info format="html"><text></text></info>
+  </question>
+  <question type="essay">
+    <name><text>1-1 使ったサービスのクライアントとサーバ</text></name>
+    <questiontext format="html"><text><![CDATA[<p>今日使ったネットワークのサービスを3つ挙げ、それぞれクライアントとサーバが何かを答えよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>サービスが3つ挙がっている</li><li>それぞれについて、クライアント（手元のブラウザやアプリ）とサーバ（事業者や大学の計算機）を区別して書けている</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>サーバがどこにあるか（大学の中、データセンター、クラウド）まで考えている</li><li>ビデオ通話などを挙げ、つなぐ相談はサーバ経由で、映像は端末どうしが直接送る場合があると気づいている（第5回の WebRTC）</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>サービス1：</p><p>サービス2：</p><p>サービス3：</p>]]></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>1-2 下の層を土管として扱う利点</text></name>
+    <questiontext format="html"><text><![CDATA[<p>アプリケーション層が下の層を「中身を見ない土管」として扱えることの利点を説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>アプリケーションは、Wi-Fi か有線か・経路・再送などの下の層の詳細を気にせず、アプリどうしのやりとりだけを設計すればよい</li><li>下の層が入れ替わっても（Wi-Fi から携帯の回線へ、など）アプリを作り直さずに済む</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>各層が独立に進化・分業できる（新しいアプリも新しい回線も、互いを待たずに作れる）</li><li>封筒の比喩など、データが下の層の中身として運ばれることと結びつけている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>1-3 IP アドレスとポート番号の役割</text></name>
+    <questiontext format="html"><text><![CDATA[<p>1台のサーバで Web とメールを同時に動かせるのはなぜか。IP アドレスとポート番号の役割から説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>IP アドレスは計算機を、ポート番号はその計算機の中のアプリ（どのサーバプログラム宛てか）を指す</li><li>Web（80・443）とメール（25・587・993 など）は別のポート番号で待ち受けるので、同じ IP アドレスに届いても OS が振り分けられる</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>クライアント側のポートは OS が一時的に大きな番号を割り当てるので、同じサーバへの複数の通信も区別できる</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>1-4 netstat で相手のポートを読む</text></name>
+    <questiontext format="html"><text><![CDATA[<p>（手を動かす）自分の PC で netstat を実行し、ESTABLISHED の行を1つ選んで、相手のポート番号からプロトコルを推測せよ。</p>
+<p><em>出力はコピーして貼り付けてよい。画面の写真（スクリーンショット）を1枚添付してもよい。 IP アドレスは伏せてもよい。</em></p>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>1</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>実行したコマンドと、選んだ ESTABLISHED の行が示されている</li><li>相手側（右側）のポート番号を正しく読めている（macOS は末尾の「.443」、Windows は「:443」の形）</li><li>ポート番号からプロトコルを推測している（443 なら HTTPS、993 なら IMAP、80 なら HTTP など）</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>自分側のポート番号が大きな一時的な番号であることに気づいている</li><li>見慣れない番号を、調べて推測している（推測が外れていても、根拠があればよい）</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>実行したコマンド：</p><p>選んだ行：</p><p>相手のポート番号と、推測したプロトコル：</p><p>そう推測した理由：</p>]]></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>第1回 ポートフォリオ</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>今回の問い</strong>　普段使っているアプリは、ネットワークの上で何をやりとりしているのか。</p>
+<p>次の2点を書く。あわせて200文字以上。</p>
+<ol><li>今回の問いに、自分の言葉で答える。講義の言い回しをなぞるのではなく、自分の言葉に置き換えて書く。</li>
+<li>分からなかったこと。「分からなかった」と書いて減点することはない。どこで詰まったかを書く。</li></ol>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点が揃って200文字以上なら2点。片方だけ、または短すぎるときは1点。「分からなかったこと」の中身で減点しない。</p>
+<p>「分からなかったこと」は次の回の冒頭で取り上げる材料にする。</p>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>1. 今回の問いへの答え：</p><p></p><p>2. 分からなかったこと：</p>]]></text></responsetemplate>
+  </question>
+  <question type="category">
+    <category><text>$course$/top/通信工学通論/第02回 DNS と電子メール</text></category>
+    <info format="html"><text></text></info>
+  </question>
+  <question type="essay">
+    <name><text>2-1 名前解決の順序</text></name>
+    <questiontext format="html"><text><![CDATA[<p>キャッシュが空のとき、www.kyushu-u.ac.jp の名前解決がどの順で進むかを説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>PC は、まずキャッシュ DNS サーバ（フルリゾルバ。大学やプロバイダのもの）に問い合わせる</li><li>キャッシュ DNS サーバが、ルート → jp → … → kyushu-u.ac.jp の権威 DNS サーバへと、上から順に「次はここに聞け」という紹介をたどる（ac.jp を1段として書いていても可）</li><li>最後に www.kyushu-u.ac.jp の A（または AAAA）レコード、つまり IP アドレスを得て PC に返す</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>得た答えを TTL の間キャッシュし、2回目からは速くなる</li><li>上の階層は、すぐ下の担当者だけを知っている（誰も全体を知らない）ことに触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>2-2 dig で MX と TXT を引く</text></name>
+    <questiontext format="html"><text><![CDATA[<p>（手を動かす）dig で kyushu-u.ac.jp の MX と TXT を引き、大学のメールがどこで受け取られているかを推測せよ。</p>
+<p><em>出力はコピーして貼り付けてよい。画面の写真（スクリーンショット）を1枚添付してもよい。</em></p>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>1</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>dig（または nslookup）で MX と TXT を引いた結果が示されている</li><li>MX に書かれたホスト名から、メールを受け取るサーバを推測している</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>MX のホスト名のドメインから、学内のサーバか、学外のメールサービスかを見分けている</li><li>TXT の v=spf1 から、送信を許されたサーバの範囲を読み取っている（2.3 の SPF）</li><li>優先度の数字（小さいほうが優先）に触れている</li></ul>
+<p><em>実際の値は時期によって変わる。結果と推測が食い違っていなければよい。</em></p>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>実行したコマンド：</p><p>MX の結果（抜粋）：</p><p>TXT の結果（抜粋）：</p><p>大学のメールがどこで受け取られているかの推測：</p>]]></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>2-3 メールのプロトコルとポート番号</text></name>
+    <questiontext format="html"><text><![CDATA[<p>メールを送るときと読むときに使うプロトコルとポート番号を、それぞれ答えよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>送る：SMTP。メールソフトから送信サーバへは 587（ログインしてから送る。465 も可）、サーバどうしの中継は 25</li><li>読む：IMAP（TLS で 993。平文の 143 も可）</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>POP3（995・110）も挙げ、手元に取り込む方式で今はあまり使わないと説明している</li><li>Web メールでは、ブラウザとの間は HTTPS（443）だと区別している</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>2-4 送信元の偽装と SPF・DKIM・DMARC</text></name>
+    <questiontext format="html"><text><![CDATA[<p>SMTP で差出人を偽れるのはなぜか。SPF・DKIM・DMARC がそれぞれ何を確かめているかとともに説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>SMTP の MAIL FROM や From ヘッダは自己申告で、確かめる仕組みがもともとない（互いを信頼できる網を前提に作られた）</li><li>SPF：送ってきたサーバの IP アドレスが、そのドメインの送信元として DNS（TXT）に登録されているか</li><li>DKIM：メールに付いた電子署名を、DNS に載せた公開鍵で確かめる（途中で書き換えられていないか）</li><li>DMARC：SPF・DKIM で確かめたドメインと From のドメインが一致するか。失敗したときにどう扱うか（拒否など）</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>3つとも受け取る側が DNS を引いて確かめていることを指摘している</li><li>Authentication-Results ヘッダで判定を見られることに触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>第2回 ポートフォリオ</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>今回の問い</strong>　名前しか知らない相手に、どうやって届けるのか。届いたメールは本物か。</p>
+<p>次の2点を書く。あわせて200文字以上。</p>
+<ol><li>今回の問いに、自分の言葉で答える。講義の言い回しをなぞるのではなく、自分の言葉に置き換えて書く。</li>
+<li>分からなかったこと。「分からなかった」と書いて減点することはない。どこで詰まったかを書く。</li></ol>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点が揃って200文字以上なら2点。片方だけ、または短すぎるときは1点。「分からなかったこと」の中身で減点しない。</p>
+<p>「分からなかったこと」は次の回の冒頭で取り上げる材料にする。</p>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>1. 今回の問いへの答え：</p><p></p><p>2. 分からなかったこと：</p>]]></text></responsetemplate>
+  </question>
+  <question type="category">
+    <category><text>$course$/top/通信工学通論/第03回 WWW と HTTP</text></category>
+    <info format="html"><text></text></info>
+  </question>
+  <question type="essay">
+    <name><text>3-1 ページが表示されるまで（DNS・TLS・HTTP）</text></name>
+    <questiontext format="html"><text><![CDATA[<p>https://www.kyushu-u.ac.jp/ja/ を開いたときに起きることを、DNS・TLS・HTTP の順に説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>DNS：www.kyushu-u.ac.jp の IP アドレスを得る（第2回の名前解決）</li><li>TLS：443 番につなぎ、証明書でサーバが本物かを確かめ、暗号化の鍵を共有する</li><li>HTTP：「GET /ja/」を Host ヘッダ付きで送り、200 と HTML を受け取る</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>HTML の中の画像・CSS・JavaScript を次々に要求して画面を描く</li><li>URL を方式・ホスト名・パスに分けるところから書いている</li><li>HTTP/3 なら QUIC の上で動くことに触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>3-2 curl -v でステータスコードを見る</text></name>
+    <questiontext format="html"><text><![CDATA[<p>（手を動かす）curl -v で任意のサイトに要求を送り、ステータスコードと Content-Type を答えよ。存在しないパスではどうなるか。</p>
+<p><em>出力はコピーして貼り付けてよい。画面の写真（スクリーンショット）を1枚添付してもよい。</em></p>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>1</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>curl -v の結果が示され、「&lt;」で始まる行からステータスコードと Content-Type を読めている</li><li>存在しないパスに送った結果を書いている（多くは 404 Not Found）</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>サイトによっては 404 ではなく、200 で「見つかりません」のページを返したり、301・302 で別の場所へ送ったりすることに気づいている</li><li>「&gt;」が送った要求、「&lt;」が受け取った応答だと区別して説明している</li></ul>
+<p><em>結果はサイトによって違う。観察したとおりに書いていればよい。</em></p>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>実行したコマンド：</p><p>ステータスコード：</p><p>Content-Type：</p><p>存在しないパスに送ったときの結果：</p>]]></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>3-3 ステートレスの利点</text></name>
+    <questiontext format="html"><text><![CDATA[<p>HTTP がステートレスであることの利点を、サーバの台数の観点から説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>サーバは要求と要求の間のことを覚えていないので、どの要求をどのサーバが受けてもよい</li><li>だからサーバを増やして負荷を分けられる（台数を増やすだけで処理できる量が増える）</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>1台が止まっても、ほかのサーバが受けられる</li><li>ログインのような状態は Cookie で要求に乗せる（第4回）ことに触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>3-4 HTTP/2・HTTP/3 で変わったこと</text></name>
+    <questiontext format="html"><text><![CDATA[<p>HTTP/2・HTTP/3 で変わったことと、変わっていないことをそれぞれ挙げよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>変わったこと：HTTP/2 は1本の接続で複数の要求を同時に流す・ヘッダを圧縮する・2進の形式になった。HTTP/3 は QUIC の上で動き、接続が速く、回線が切り替わっても続く</li><li>変わっていないこと：メソッド・ステータスコード・ヘッダの意味</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>開発者ツールや curl では、今までどおり文字の形で表示されることに触れている</li><li>HTTP/2・3 はブラウザでは HTTPS でしか使われないことに触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>第3回 ポートフォリオ</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>今回の問い</strong>　ブラウザがページを表示するまでに、何が起きているのか。</p>
+<p>次の2点を書く。あわせて200文字以上。</p>
+<ol><li>今回の問いに、自分の言葉で答える。講義の言い回しをなぞるのではなく、自分の言葉に置き換えて書く。</li>
+<li>分からなかったこと。「分からなかった」と書いて減点することはない。どこで詰まったかを書く。</li></ol>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点が揃って200文字以上なら2点。片方だけ、または短すぎるときは1点。「分からなかったこと」の中身で減点しない。</p>
+<p>「分からなかったこと」は次の回の冒頭で取り上げる材料にする。</p>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>1. 今回の問いへの答え：</p><p></p><p>2. 分からなかったこと：</p>]]></text></responsetemplate>
+  </question>
+  <question type="category">
+    <category><text>$course$/top/通信工学通論/第04回 Web アプリケーションと Web API</text></category>
+    <info format="html"><text></text></info>
+  </question>
+  <question type="essay">
+    <name><text>4-1 Cookie とログイン状態</text></name>
+    <questiontext format="html"><text><![CDATA[<p>HTTP はステートレスなのに、ログイン状態が続くのはなぜか。Cookie の働きから説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>HTTP はステートレスで、サーバは要求と要求の間のことを覚えていない</li><li>ログインに成功すると、サーバが Set-Cookie で小さなデータ（セッション ID や署名付きの値）をブラウザに保存させる</li><li>ブラウザは、同じサイトへのその後の要求に Cookie ヘッダで自動的に付けて送り、サーバはそれを見て誰かを判断する</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>状態はサーバが「覚えている」のではなく、要求に毎回乗っている（名札を見せている）と説明している</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>4-2 Cookie 型とサーバセッション型</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Cookie 型とサーバセッション型の違いを、強制的にログアウトさせるときの観点から説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>Cookie 型：状態そのものをブラウザの Cookie に（署名して）持つので、発行した Cookie を期限より前に無効にするのが難しい</li><li>サーバセッション型：状態はサーバの表に、ブラウザには番号だけを持たせるので、表から消せばすぐにログアウトさせられる</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>Cookie が盗まれたときにも、サーバセッション型なら表から消して止められる</li><li>代わりにサーバセッション型は、サーバを増やすときに表を共有する必要がある</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>4-3 DELETE API を追加する</text></name>
+    <questiontext format="html"><text><![CDATA[<p>（手を動かす）実習の API に、投稿を1件消す DELETE /api/posts/&lt;id&gt; を追加せよ。</p>
+<p><em>追加したコードと、curl で確かめたコマンドと結果を書く。api.py を添付してもよい。</em></p>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>monospaced</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>20</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>1</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>DELETE メソッドの経路を追加している（bottle なら @delete('/api/posts/&lt;id:int&gt;')、または @route(…, method='DELETE')）</li><li>指定した id の投稿を posts から取り除いている（URL から来た id を数として扱っている）</li><li>curl -X DELETE localhost:8080/api/posts/1 などで確かめた結果がある</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>存在しない id のとき 404 を返している（response.status = 404 など）</li><li>消した後に id を len(posts) + 1 で振ると番号がぶつかることに気づき、手当てしている</li></ul>
+<p><strong>解答例</strong></p>
+<pre>from bottle import delete, response
+
+@delete('/api/posts/&lt;id:int&gt;')
+def delete_post(id):
+    for p in posts:
+        if p['id'] == id:
+            posts.remove(p)
+            return {'ok': True, 'count': len(posts)}
+    response.status = 404
+    return {'ok': False, 'error': 'not found'}</pre>]]></text></graderinfo>
+    <responsetemplate format="plain_text"><text><![CDATA[# 追加したコード
+
+
+# 確かめたコマンドと結果
+]]></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>4-4 OAuth とアクセストークン</text></name>
+    <questiontext format="html"><text><![CDATA[<p>OAuth を使うと、外部のアプリにパスワードを教えずに済むのはなぜか。アクセストークンの性質とともに説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>パスワードは認可サーバ（Google など）にだけ入力し、外部のアプリには渡さない。アプリは利用者の同意の後に発行されるアクセストークンを受け取る</li><li>アクセストークンは権限を絞れる（カレンダーの読み取りだけ、など）・期限がある・後から取り消せる</li><li>だからトークンが漏れても被害が限られ、パスワードを変える必要もない</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>OAuth 2.0 は認可（何をさせてよいか）、OpenID Connect は認証（誰か）と区別している</li><li>第7回の AIエージェントも OAuth で許可を受け取っていることに触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>第4回 ポートフォリオ</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>今回の問い</strong>　状態を持たない HTTP の上で、ログインや掲示板はどう作られているのか。</p>
+<p>次の2点を書く。あわせて200文字以上。</p>
+<ol><li>今回の問いに、自分の言葉で答える。講義の言い回しをなぞるのではなく、自分の言葉に置き換えて書く。</li>
+<li>分からなかったこと。「分からなかった」と書いて減点することはない。どこで詰まったかを書く。</li></ol>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点が揃って200文字以上なら2点。片方だけ、または短すぎるときは1点。「分からなかったこと」の中身で減点しない。</p>
+<p>「分からなかったこと」は次の回の冒頭で取り上げる材料にする。</p>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>1. 今回の問いへの答え：</p><p></p><p>2. 分からなかったこと：</p>]]></text></responsetemplate>
+  </question>
+  <question type="category">
+    <category><text>$course$/top/通信工学通論/第05回 クラウド・仮想化・P2P</text></category>
+    <info format="html"><text></text></info>
+  </question>
+  <question type="essay">
+    <name><text>5-1 失敗のコストが下がった</text></name>
+    <questiontext format="html"><text><![CDATA[<p>クラウドで「失敗のコストが下がった」とはどういうことか。オンプレミスと比べて説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>オンプレミスでは、見積り・発注・設置に数週間〜数か月かかり、先に大きく払い、ピークに合わせて買う。試してうまくいかないと、買った機材が無駄になる</li><li>クラウドでは数分で借りられ、使った分だけ払い、要らなくなれば消せば止まる。だから「試して、駄目ならやめる」が小さな損で済む</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>履修登録のように負荷が一時的に跳ね上がる例を挙げている</li><li>逆に、使う量が安定して多いと自前のほうが安いこと（クラウドの暗黒面）にも触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>5-2 仮想機械とコンテナ</text></name>
+    <questiontext format="html"><text><![CDATA[<p>仮想機械とコンテナの違いを、カーネルと分離の強さの観点から説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>仮想機械はハイパーバイザの上で OS（カーネル）ごと動かし、仮想機械ごとにカーネルを持つ。分離が強く、違う OS も動かせる</li><li>コンテナはホストのカーネルを共有し、プロセスから見える世界と資源だけを分ける。軽くて速いが、カーネルの弱点が共有されるので分離は中程度</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>起動時間（数十秒と1秒未満）やメモリ（GB と MB）の違いに触れている</li><li>使い分け（信頼できないコードには仮想機械、自分たちのアプリを多く動かすならコンテナ。クラウドでは仮想機械の中でコンテナ）を述べている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>5-3 docker logs を読む</text></name>
+    <questiontext format="html"><text><![CDATA[<p>（手を動かす）docker run で nginx を起動し、docker logs に出た1行を読んで、何が記録されているかを説明せよ。</p>
+<p><em>出力はコピーして貼り付けてよい。画面の写真（スクリーンショット）を1枚添付してもよい。</em></p>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>1</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>docker run と docker logs を実行し、ログの1行が示されている</li><li>アクセスログの項目を読めている：要求元の IP アドレス、日時、要求行（GET / HTTP/1.1 など）、ステータスコード（200 など）、送ったバイト数、User-Agent（curl やブラウザ）</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>第3回の HTTP の要求と応答に対応づけている</li><li>要求元が 172.17.0.1 などになるのは、--publish で手元のポートからコンテナへ転送しているためだと気づいている</li></ul>
+<p><em>起動時のログ（設定の読み込みや worker process の起動）を選んだ場合も、何の記録かを説明できていればよい。</em></p>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>実行したコマンド：</p><p>選んだログの1行：</p><p>何が記録されているか：</p>]]></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>5-4 P2P の得意と苦手</text></name>
+    <questiontext format="html"><text><![CDATA[<p>P2P が「規模の急拡大に強い」理由と、「データの一元的な管理が苦手」な理由をそれぞれ説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>規模の急拡大に強い：参加者（ピア）が増えると、配る側も同じだけ増えるので、サーバを増強しなくても耐えられる</li><li>データの一元的な管理が苦手：データが多数のピアに分散し、ピアは出入りし、全体を管理する者がいないので、最新の正しいデータを1か所で保証・更新・削除・監視しにくい</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>クライアント・サーバと対比して説明している（サーバを増やす必要がある／サーバで一元管理しやすい）</li><li>一部のピアが抜けても続く（障害に強い）ことに触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>第5回 ポートフォリオ</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>今回の問い</strong>　アプリはどこで動いているのか。サーバを置かずに動かす形はありうるのか。</p>
+<p>次の2点を書く。あわせて200文字以上。</p>
+<ol><li>今回の問いに、自分の言葉で答える。講義の言い回しをなぞるのではなく、自分の言葉に置き換えて書く。</li>
+<li>分からなかったこと。「分からなかった」と書いて減点することはない。どこで詰まったかを書く。</li></ol>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点が揃って200文字以上なら2点。片方だけ、または短すぎるときは1点。「分からなかったこと」の中身で減点しない。</p>
+<p>「分からなかったこと」は次の回の冒頭で取り上げる材料にする。</p>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>1. 今回の問いへの答え：</p><p></p><p>2. 分からなかったこと：</p>]]></text></responsetemplate>
+  </question>
+  <question type="category">
+    <category><text>$course$/top/通信工学通論/第06回 LLM のしくみと API</text></category>
+    <info format="html"><text></text></info>
+  </question>
+  <question type="essay">
+    <name><text>6-1 AI 用語の入れ子</text></name>
+    <questiontext format="html"><text><![CDATA[<p>AI・機械学習・深層学習・生成AI・LLM の関係を入れ子の図で示せ。それぞれに例を1つ挙げること。</p>
+<p><em>図は、字下げで入れ子を表して文字で書いてもよい。手で描いた図の写真を添付してもよい。</em></p>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>1</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>外側から AI ⊃ 機械学習 ⊃ 深層学習 ⊃ 生成AI ⊃ LLM の順の入れ子になっている</li><li>それぞれに妥当な例が1つずつある（例：AI—囲碁AI・ルールで動く診断システム、機械学習—迷惑メールの判定、深層学習—画像認識・音声認識、生成AI—画像生成・音声合成、LLM—ChatGPT・Claude・Gemini）</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>内側の層の例を外側の層の例として挙げていない（外側だけに当てはまる例を選んでいる）</li><li>生成AI には LLM でないもの（画像生成など）もあることに触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>AI（例：）</p><p>　機械学習（例：）</p><p>　　深層学習（例：）</p><p>　　　生成AI（例：）</p><p>　　　　LLM（例：）</p>]]></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>6-2 ハルシネーションは仕組みの帰結</text></name>
+    <questiontext format="html"><text><![CDATA[<p>LLM のハルシネーションが「バグではなく仕組みの帰結」である理由を、LLM が実際に計算していることから説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>LLM は、それまでの文脈に続く次のトークンの確率を計算し、そこから選ぶことを繰り返している</li><li>事実を調べたり確かめたりする過程はなく、もっともらしい続きを作っているだけなので、もっともらしいが誤った文が出てくる</li><li>「知らない」ことを検知する仕組みがもともとないので、直せば消える実装の誤り（バグ）ではない</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>RAG・ツール利用・人による確認など、弱点を補う方法に触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>6-3 ステートレスな LLM API と料金</text></name>
+    <questiontext format="html"><text><![CDATA[<p>LLM API がステートレスであることが、会話が長くなったときの料金にどう影響するかを説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>API は前の会話を覚えていないので、アプリが毎回それまでの会話の履歴を全部送り直している</li><li>料金は入力と出力のトークン数で決まるので、会話が長くなるほど1回ごとの入力トークンが増え、料金も増える</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>1回ごとの量が伸びるので、累計はおおよそ回数の2乗で増えると見積もっている</li><li>コンテキストウィンドウの上限に触れ、要約や古い履歴を捨てるなどの工夫を挙げている</li><li>サーバ側で履歴を預かる API もあることに触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>6-4 自由な文章と JSON Schema</text></name>
+    <questiontext format="html"><text><![CDATA[<p>（実習）自由な文章で答えさせた場合と、JSON Schema で形を決めた場合の違いを、プログラムで扱う立場から説明せよ。</p>
+<p><em>実習で見た答えを、短く引用してもよい。</em></p>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>1</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>自由な文章は人には読みやすいが、表現が毎回揺れるので、どの対応を選んだか・重大度はどれかをプログラムで確実に取り出せない</li><li>JSON Schema で形（キー・型・必須項目・enum の選択肢）を決めると、ans["severity"] のように確実に取り出して、条件分岐や次の処理に使える</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>実習で見た具体的な答え（A01 など）を挙げて比べている</li><li>形が保証されても、中身（判断）が正しいとは限らないことに触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>第6回 ポートフォリオ</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>今回の問い</strong>　LLM は何をしていて、ネットワークの上でどう使われているのか。</p>
+<p>次の2点を書く。あわせて200文字以上。</p>
+<ol><li>今回の問いに、自分の言葉で答える。講義の言い回しをなぞるのではなく、自分の言葉に置き換えて書く。</li>
+<li>分からなかったこと。「分からなかった」と書いて減点することはない。どこで詰まったかを書く。</li></ol>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点が揃って200文字以上なら2点。片方だけ、または短すぎるときは1点。「分からなかったこと」の中身で減点しない。</p>
+<p>「分からなかったこと」は次の回の冒頭で取り上げる材料にする。</p>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>1. 今回の問いへの答え：</p><p></p><p>2. 分からなかったこと：</p>]]></text></responsetemplate>
+  </question>
+  <question type="category">
+    <category><text>$course$/top/通信工学通論/第07回 AIエージェントと MCP</text></category>
+    <info format="html"><text></text></info>
+  </question>
+  <question type="essay">
+    <name><text>7-1 ツール呼び出しの役割分担</text></name>
+    <questiontext format="html"><text><![CDATA[<p>ツール呼び出しで LLM とプログラムはそれぞれ何を担うか。LLM に道具を直接実行させないことの利点を述べよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>LLM は、どの道具をどの引数で呼ぶかを決めて、名前と引数を JSON で返すだけで、実行はしない</li><li>プログラム（ホスト）が実際に道具を実行し、結果を LLM に戻す</li><li>利点：実行する前にプログラムが確かめて止められる（引数がおかしければ実行しない、取り消せない操作は人間に確認する、許されていない道具はそもそも渡さない）</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>何を実行したかを記録できる、プロンプトインジェクション（第8回）への備えを入れる場所になる、などに触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>7-2 MCP と A2A</text></name>
+    <questiontext format="html"><text><![CDATA[<p>MCP と A2A は、それぞれ何と何をつなぐか。どちらもアプリケーション層のプロトコルだと言える理由を述べよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>MCP はエージェントと道具・データ（メール、ファイル、Web API など）を、A2A はエージェントとエージェントをつなぐ</li><li>どちらも JSON-RPC 2.0 のメッセージを HTTP（MCP は手元のサーバなら標準入出力）で運び、アプリどうしのやりとりの形式・順番・意味を決めている。下の層は土管として使っているのでアプリケーション層のプロトコルである</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>相手を知る方法（MCP は tools/list、A2A は Agent Card）の違いに触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>7-3 会議の招待エージェントのプロトコル分解</text></name>
+    <questiontext format="html"><text><![CDATA[<p>会議の招待を拾うエージェントの通信を、DNS・HTTP・OAuth・メールなど、これまで学んだプロトコルに分解して説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>エージェントと LLM：HTTPS の POST と JSON（SSE で少しずつ受け取る）</li><li>エージェントと Gmail・カレンダー：MCP（コネクタ）を経て、各サービスの Web API（HTTP と JSON）</li><li>サービスを使う許可：OAuth 2.0 のアクセストークン</li><li>会議の招待そのもの：電子メール（SMTP で届く、MIME、カレンダー形式の添付）</li><li>下支え：DNS で名前を引き、TLS で通信を守る</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>どの回で学んだものかを対応づけている</li></ul>
+<p><em>5項目のうち4つ以上が正しく対応づけられていれば満点としてよい。</em></p>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>7-4 ask_human の条件</text></name>
+    <questiontext format="html"><text><![CDATA[<p>（実習）3つの条件を比べた結果をもとに、自分のルールの ask_human の条件を1つ選び、その線を引いた理由を説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>1</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>人間中心・完全委譲・判断 DSL の3条件で比べた結果が示されている</li><li>ask_human の条件が具体的に1つ示されている（例：重要な機器の isolate_host、confidence が 0.7 未満、disable_account）</li><li>理由が、取り消しにくさ・業務への影響・答えの揺れ・承認の負担など、速さと安全の釣り合いで説明されている</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>自分のルールで実際に動かした結果と結びつけて説明している</li></ul>
+<p><em>正解は1つではない。線を引いた理由が筋道立っていればよい。</em></p>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>3つの条件を比べた結果（承認した回数・かかった時間・誤った隔離の有無など）：</p><p>選んだ ask_human の条件：</p><p>その線を引いた理由：</p>]]></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>第7回 ポートフォリオ</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>今回の問い</strong>　AIエージェントは、ネットワークの上で何をしているのか。何を任せてよいのか。</p>
+<p>次の2点を書く。あわせて200文字以上。</p>
+<ol><li>今回の問いに、自分の言葉で答える。講義の言い回しをなぞるのではなく、自分の言葉に置き換えて書く。</li>
+<li>分からなかったこと。「分からなかった」と書いて減点することはない。どこで詰まったかを書く。</li></ol>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点が揃って200文字以上なら2点。片方だけ、または短すぎるときは1点。「分からなかったこと」の中身で減点しない。</p>
+<p>「分からなかったこと」は次の回の冒頭で取り上げる材料にする。</p>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>1. 今回の問いへの答え：</p><p></p><p>2. 分からなかったこと：</p>]]></text></responsetemplate>
+  </question>
+  <question type="category">
+    <category><text>$course$/top/通信工学通論/第08回 セキュリティ：暗号・認証・Web・AI</text></category>
+    <info format="html"><text></text></info>
+  </question>
+  <question type="essay">
+    <name><text>8-1 TLS の公開鍵暗号と共通鍵暗号</text></name>
+    <questiontext format="html"><text><![CDATA[<p>TLS で公開鍵暗号と共通鍵暗号をどう使い分けているか。それぞれを使う理由とともに説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>公開鍵暗号：最初に、証明書と署名で相手が本物かを確かめ、共通鍵を安全に共有する（鍵交換）のに使う。鍵を安全に渡す問題を解けるが、計算が重い</li><li>共通鍵暗号：共有した鍵で、その後のデータ本体を暗号化する。速いので大量のデータに向く</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>ハイブリッド方式と呼び、SSH も同じ形だと触れている</li><li>TLS が保証する機密性・完全性・真正性と対応づけている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>8-2 パスキーとフィッシング</text></name>
+    <questiontext format="html"><text><![CDATA[<p>パスキーがフィッシングに強い理由を、パスワードと比べて説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>パスワードは、偽サイトに入力すれば盗まれ、本物のサイトで使われる（SMS の確認コードも、偽サイトがすぐ本物に入力すれば突破される）</li><li>パスキーでは秘密鍵が端末から出ず、サーバに送るのは署名だけ</li><li>端末（ブラウザ）が接続先のドメインを確かめ、そのサイト用の鍵でしか署名しないので、偽サイトでは使えない。利用者の注意力に頼らない</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>サーバには公開鍵しか置かないので、サーバから漏れても悪用しにくいことに触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>8-3 観察した脆弱性の分析</text></name>
+    <questiontext format="html"><text><![CDATA[<p>（実習）観察した脆弱性を1つ選び、データがどこから入り、どこで命令として解釈されたかと、その対策を説明せよ。</p>
+<p><em>実習で見た画面や SQL を、短く引用してもよい。</em></p>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>1</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>データが入った場所（入力欄、URL のパラメータ、Cookie など）を具体的に書いている</li><li>どこで命令として解釈されたかを書いている（SQL の組み立て、HTML に出力したときの script、シェル）</li><li>対策がその脆弱性に合っている（プレースホルダ、出力時のエスケープ、CSRF トークン・SameSite、シェルを通さず引数を分ける）</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>実際に観察した SQL や画面を示している</li><li>「データとコードの境界のあいまいさ」という共通の構造に結びつけている</li></ul>
+<p><em>セッションハイジャック・CSRF を選んだ場合は「命令として解釈」の形と少しずれる。何が盗まれ（何が勝手に送られ）、なぜサーバが本人と区別できなかったかと、その対策が書けていればよい。</em></p>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>選んだ脆弱性：</p><p>データが入った場所：</p><p>命令として解釈された場所：</p><p>対策：</p>]]></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>8-4 プロンプトインジェクションと SQL インジェクション</text></name>
+    <questiontext format="html"><text><![CDATA[<p>プロンプトインジェクションと SQL インジェクションに共通する構造を述べよ。また、前者の対策が「被害の限定」になる理由を説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>共通の構造：データのつもりの入力が命令として解釈される（データとコードの境界があいまい）。SQL インジェクションでは SQL として、プロンプトインジェクションでは LLM が読んだメールや Web ページが指示として解釈される</li><li>SQL にはプレースホルダという確実な対策があるが、自然言語には「ここからはデータ」と確実に示す仕組みがないので、根本的には防げない</li><li>だから破られる前提で被害を限る（最小権限、取り消せない操作の前の承認点、信頼できない入力の隔離、記録と監査、サンドボックス）</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>第7回の実習（承認点の設計）と結びつけている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>第8回 ポートフォリオ</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>今回の問い</strong>　顔の見えない相手を、どう信用するのか。AI に何を任せてよいのか。</p>
+<p>次の2点を書く。あわせて200文字以上。</p>
+<ol><li>今回の問いに、自分の言葉で答える。講義の言い回しをなぞるのではなく、自分の言葉に置き換えて書く。</li>
+<li>分からなかったこと。「分からなかった」と書いて減点することはない。どこで詰まったかを書く。</li></ol>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点が揃って200文字以上なら2点。片方だけ、または短すぎるときは1点。「分からなかったこと」の中身で減点しない。</p>
+<p>「分からなかったこと」は次の回の冒頭で取り上げる材料にする。</p>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>1. 今回の問いへの答え：</p><p></p><p>2. 分からなかったこと：</p>]]></text></responsetemplate>
+  </question>
+</quiz>

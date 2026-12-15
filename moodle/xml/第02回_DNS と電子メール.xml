@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 通信工学通論（アプリケーション層編）演習
+     moodle/build-xml.js が slides/decks/lecNN.js から生成。手で直さないこと -->
+<quiz>
+  <question type="category">
+    <category><text>$course$/top/通信工学通論/第02回 DNS と電子メール</text></category>
+    <info format="html"><text></text></info>
+  </question>
+  <question type="essay">
+    <name><text>2-1 名前解決の順序</text></name>
+    <questiontext format="html"><text><![CDATA[<p>キャッシュが空のとき、www.kyushu-u.ac.jp の名前解決がどの順で進むかを説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>PC は、まずキャッシュ DNS サーバ（フルリゾルバ。大学やプロバイダのもの）に問い合わせる</li><li>キャッシュ DNS サーバが、ルート → jp → … → kyushu-u.ac.jp の権威 DNS サーバへと、上から順に「次はここに聞け」という紹介をたどる（ac.jp を1段として書いていても可）</li><li>最後に www.kyushu-u.ac.jp の A（または AAAA）レコード、つまり IP アドレスを得て PC に返す</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>得た答えを TTL の間キャッシュし、2回目からは速くなる</li><li>上の階層は、すぐ下の担当者だけを知っている（誰も全体を知らない）ことに触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>2-2 dig で MX と TXT を引く</text></name>
+    <questiontext format="html"><text><![CDATA[<p>（手を動かす）dig で kyushu-u.ac.jp の MX と TXT を引き、大学のメールがどこで受け取られているかを推測せよ。</p>
+<p><em>出力はコピーして貼り付けてよい。画面の写真（スクリーンショット）を1枚添付してもよい。</em></p>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>1</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>dig（または nslookup）で MX と TXT を引いた結果が示されている</li><li>MX に書かれたホスト名から、メールを受け取るサーバを推測している</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>MX のホスト名のドメインから、学内のサーバか、学外のメールサービスかを見分けている</li><li>TXT の v=spf1 から、送信を許されたサーバの範囲を読み取っている（2.3 の SPF）</li><li>優先度の数字（小さいほうが優先）に触れている</li></ul>
+<p><em>実際の値は時期によって変わる。結果と推測が食い違っていなければよい。</em></p>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>実行したコマンド：</p><p>MX の結果（抜粋）：</p><p>TXT の結果（抜粋）：</p><p>大学のメールがどこで受け取られているかの推測：</p>]]></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>2-3 メールのプロトコルとポート番号</text></name>
+    <questiontext format="html"><text><![CDATA[<p>メールを送るときと読むときに使うプロトコルとポート番号を、それぞれ答えよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>送る：SMTP。メールソフトから送信サーバへは 587（ログインしてから送る。465 も可）、サーバどうしの中継は 25</li><li>読む：IMAP（TLS で 993。平文の 143 も可）</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>POP3（995・110）も挙げ、手元に取り込む方式で今はあまり使わないと説明している</li><li>Web メールでは、ブラウザとの間は HTTPS（443）だと区別している</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>2-4 送信元の偽装と SPF・DKIM・DMARC</text></name>
+    <questiontext format="html"><text><![CDATA[<p>SMTP で差出人を偽れるのはなぜか。SPF・DKIM・DMARC がそれぞれ何を確かめているかとともに説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>SMTP の MAIL FROM や From ヘッダは自己申告で、確かめる仕組みがもともとない（互いを信頼できる網を前提に作られた）</li><li>SPF：送ってきたサーバの IP アドレスが、そのドメインの送信元として DNS（TXT）に登録されているか</li><li>DKIM：メールに付いた電子署名を、DNS に載せた公開鍵で確かめる（途中で書き換えられていないか）</li><li>DMARC：SPF・DKIM で確かめたドメインと From のドメインが一致するか。失敗したときにどう扱うか（拒否など）</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>3つとも受け取る側が DNS を引いて確かめていることを指摘している</li><li>Authentication-Results ヘッダで判定を見られることに触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>第2回 ポートフォリオ</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>今回の問い</strong>　名前しか知らない相手に、どうやって届けるのか。届いたメールは本物か。</p>
+<p>次の2点を書く。あわせて200文字以上。</p>
+<ol><li>今回の問いに、自分の言葉で答える。講義の言い回しをなぞるのではなく、自分の言葉に置き換えて書く。</li>
+<li>分からなかったこと。「分からなかった」と書いて減点することはない。どこで詰まったかを書く。</li></ol>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点が揃って200文字以上なら2点。片方だけ、または短すぎるときは1点。「分からなかったこと」の中身で減点しない。</p>
+<p>「分からなかったこと」は次の回の冒頭で取り上げる材料にする。</p>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>1. 今回の問いへの答え：</p><p></p><p>2. 分からなかったこと：</p>]]></text></responsetemplate>
+  </question>
+</quiz>

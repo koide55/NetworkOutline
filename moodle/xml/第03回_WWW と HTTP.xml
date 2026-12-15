@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 通信工学通論（アプリケーション層編）演習
+     moodle/build-xml.js が slides/decks/lecNN.js から生成。手で直さないこと -->
+<quiz>
+  <question type="category">
+    <category><text>$course$/top/通信工学通論/第03回 WWW と HTTP</text></category>
+    <info format="html"><text></text></info>
+  </question>
+  <question type="essay">
+    <name><text>3-1 ページが表示されるまで（DNS・TLS・HTTP）</text></name>
+    <questiontext format="html"><text><![CDATA[<p>https://www.kyushu-u.ac.jp/ja/ を開いたときに起きることを、DNS・TLS・HTTP の順に説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>DNS：www.kyushu-u.ac.jp の IP アドレスを得る（第2回の名前解決）</li><li>TLS：443 番につなぎ、証明書でサーバが本物かを確かめ、暗号化の鍵を共有する</li><li>HTTP：「GET /ja/」を Host ヘッダ付きで送り、200 と HTML を受け取る</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>HTML の中の画像・CSS・JavaScript を次々に要求して画面を描く</li><li>URL を方式・ホスト名・パスに分けるところから書いている</li><li>HTTP/3 なら QUIC の上で動くことに触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>3-2 curl -v でステータスコードを見る</text></name>
+    <questiontext format="html"><text><![CDATA[<p>（手を動かす）curl -v で任意のサイトに要求を送り、ステータスコードと Content-Type を答えよ。存在しないパスではどうなるか。</p>
+<p><em>出力はコピーして貼り付けてよい。画面の写真（スクリーンショット）を1枚添付してもよい。</em></p>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>1</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>curl -v の結果が示され、「&lt;」で始まる行からステータスコードと Content-Type を読めている</li><li>存在しないパスに送った結果を書いている（多くは 404 Not Found）</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>サイトによっては 404 ではなく、200 で「見つかりません」のページを返したり、301・302 で別の場所へ送ったりすることに気づいている</li><li>「&gt;」が送った要求、「&lt;」が受け取った応答だと区別して説明している</li></ul>
+<p><em>結果はサイトによって違う。観察したとおりに書いていればよい。</em></p>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>実行したコマンド：</p><p>ステータスコード：</p><p>Content-Type：</p><p>存在しないパスに送ったときの結果：</p>]]></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>3-3 ステートレスの利点</text></name>
+    <questiontext format="html"><text><![CDATA[<p>HTTP がステートレスであることの利点を、サーバの台数の観点から説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>サーバは要求と要求の間のことを覚えていないので、どの要求をどのサーバが受けてもよい</li><li>だからサーバを増やして負荷を分けられる（台数を増やすだけで処理できる量が増える）</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>1台が止まっても、ほかのサーバが受けられる</li><li>ログインのような状態は Cookie で要求に乗せる（第4回）ことに触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>3-4 HTTP/2・HTTP/3 で変わったこと</text></name>
+    <questiontext format="html"><text><![CDATA[<p>HTTP/2・HTTP/3 で変わったことと、変わっていないことをそれぞれ挙げよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>変わったこと：HTTP/2 は1本の接続で複数の要求を同時に流す・ヘッダを圧縮する・2進の形式になった。HTTP/3 は QUIC の上で動き、接続が速く、回線が切り替わっても続く</li><li>変わっていないこと：メソッド・ステータスコード・ヘッダの意味</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>開発者ツールや curl では、今までどおり文字の形で表示されることに触れている</li><li>HTTP/2・3 はブラウザでは HTTPS でしか使われないことに触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>第3回 ポートフォリオ</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>今回の問い</strong>　ブラウザがページを表示するまでに、何が起きているのか。</p>
+<p>次の2点を書く。あわせて200文字以上。</p>
+<ol><li>今回の問いに、自分の言葉で答える。講義の言い回しをなぞるのではなく、自分の言葉に置き換えて書く。</li>
+<li>分からなかったこと。「分からなかった」と書いて減点することはない。どこで詰まったかを書く。</li></ol>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点が揃って200文字以上なら2点。片方だけ、または短すぎるときは1点。「分からなかったこと」の中身で減点しない。</p>
+<p>「分からなかったこと」は次の回の冒頭で取り上げる材料にする。</p>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>1. 今回の問いへの答え：</p><p></p><p>2. 分からなかったこと：</p>]]></text></responsetemplate>
+  </question>
+</quiz>

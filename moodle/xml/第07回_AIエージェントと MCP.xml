@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 通信工学通論（アプリケーション層編）演習
+     moodle/build-xml.js が slides/decks/lecNN.js から生成。手で直さないこと -->
+<quiz>
+  <question type="category">
+    <category><text>$course$/top/通信工学通論/第07回 AIエージェントと MCP</text></category>
+    <info format="html"><text></text></info>
+  </question>
+  <question type="essay">
+    <name><text>7-1 ツール呼び出しの役割分担</text></name>
+    <questiontext format="html"><text><![CDATA[<p>ツール呼び出しで LLM とプログラムはそれぞれ何を担うか。LLM に道具を直接実行させないことの利点を述べよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>LLM は、どの道具をどの引数で呼ぶかを決めて、名前と引数を JSON で返すだけで、実行はしない</li><li>プログラム（ホスト）が実際に道具を実行し、結果を LLM に戻す</li><li>利点：実行する前にプログラムが確かめて止められる（引数がおかしければ実行しない、取り消せない操作は人間に確認する、許されていない道具はそもそも渡さない）</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>何を実行したかを記録できる、プロンプトインジェクション（第8回）への備えを入れる場所になる、などに触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>7-2 MCP と A2A</text></name>
+    <questiontext format="html"><text><![CDATA[<p>MCP と A2A は、それぞれ何と何をつなぐか。どちらもアプリケーション層のプロトコルだと言える理由を述べよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>MCP はエージェントと道具・データ（メール、ファイル、Web API など）を、A2A はエージェントとエージェントをつなぐ</li><li>どちらも JSON-RPC 2.0 のメッセージを HTTP（MCP は手元のサーバなら標準入出力）で運び、アプリどうしのやりとりの形式・順番・意味を決めている。下の層は土管として使っているのでアプリケーション層のプロトコルである</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>相手を知る方法（MCP は tools/list、A2A は Agent Card）の違いに触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>7-3 会議の招待エージェントのプロトコル分解</text></name>
+    <questiontext format="html"><text><![CDATA[<p>会議の招待を拾うエージェントの通信を、DNS・HTTP・OAuth・メールなど、これまで学んだプロトコルに分解して説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>エージェントと LLM：HTTPS の POST と JSON（SSE で少しずつ受け取る）</li><li>エージェントと Gmail・カレンダー：MCP（コネクタ）を経て、各サービスの Web API（HTTP と JSON）</li><li>サービスを使う許可：OAuth 2.0 のアクセストークン</li><li>会議の招待そのもの：電子メール（SMTP で届く、MIME、カレンダー形式の添付）</li><li>下支え：DNS で名前を引き、TLS で通信を守る</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>どの回で学んだものかを対応づけている</li></ul>
+<p><em>5項目のうち4つ以上が正しく対応づけられていれば満点としてよい。</em></p>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>7-4 ask_human の条件</text></name>
+    <questiontext format="html"><text><![CDATA[<p>（実習）3つの条件を比べた結果をもとに、自分のルールの ask_human の条件を1つ選び、その線を引いた理由を説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>1</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>人間中心・完全委譲・判断 DSL の3条件で比べた結果が示されている</li><li>ask_human の条件が具体的に1つ示されている（例：重要な機器の isolate_host、confidence が 0.7 未満、disable_account）</li><li>理由が、取り消しにくさ・業務への影響・答えの揺れ・承認の負担など、速さと安全の釣り合いで説明されている</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>自分のルールで実際に動かした結果と結びつけて説明している</li></ul>
+<p><em>正解は1つではない。線を引いた理由が筋道立っていればよい。</em></p>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>3つの条件を比べた結果（承認した回数・かかった時間・誤った隔離の有無など）：</p><p>選んだ ask_human の条件：</p><p>その線を引いた理由：</p>]]></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>第7回 ポートフォリオ</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>今回の問い</strong>　AIエージェントは、ネットワークの上で何をしているのか。何を任せてよいのか。</p>
+<p>次の2点を書く。あわせて200文字以上。</p>
+<ol><li>今回の問いに、自分の言葉で答える。講義の言い回しをなぞるのではなく、自分の言葉に置き換えて書く。</li>
+<li>分からなかったこと。「分からなかった」と書いて減点することはない。どこで詰まったかを書く。</li></ol>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点が揃って200文字以上なら2点。片方だけ、または短すぎるときは1点。「分からなかったこと」の中身で減点しない。</p>
+<p>「分からなかったこと」は次の回の冒頭で取り上げる材料にする。</p>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>1. 今回の問いへの答え：</p><p></p><p>2. 分からなかったこと：</p>]]></text></responsetemplate>
+  </question>
+</quiz>

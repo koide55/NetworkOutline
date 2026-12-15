@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 通信工学通論（アプリケーション層編）演習
+     moodle/build-xml.js が slides/decks/lecNN.js から生成。手で直さないこと -->
+<quiz>
+  <question type="category">
+    <category><text>$course$/top/通信工学通論/第08回 セキュリティ：暗号・認証・Web・AI</text></category>
+    <info format="html"><text></text></info>
+  </question>
+  <question type="essay">
+    <name><text>8-1 TLS の公開鍵暗号と共通鍵暗号</text></name>
+    <questiontext format="html"><text><![CDATA[<p>TLS で公開鍵暗号と共通鍵暗号をどう使い分けているか。それぞれを使う理由とともに説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>公開鍵暗号：最初に、証明書と署名で相手が本物かを確かめ、共通鍵を安全に共有する（鍵交換）のに使う。鍵を安全に渡す問題を解けるが、計算が重い</li><li>共通鍵暗号：共有した鍵で、その後のデータ本体を暗号化する。速いので大量のデータに向く</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>ハイブリッド方式と呼び、SSH も同じ形だと触れている</li><li>TLS が保証する機密性・完全性・真正性と対応づけている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>8-2 パスキーとフィッシング</text></name>
+    <questiontext format="html"><text><![CDATA[<p>パスキーがフィッシングに強い理由を、パスワードと比べて説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>パスワードは、偽サイトに入力すれば盗まれ、本物のサイトで使われる（SMS の確認コードも、偽サイトがすぐ本物に入力すれば突破される）</li><li>パスキーでは秘密鍵が端末から出ず、サーバに送るのは署名だけ</li><li>端末（ブラウザ）が接続先のドメインを確かめ、そのサイト用の鍵でしか署名しないので、偽サイトでは使えない。利用者の注意力に頼らない</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>サーバには公開鍵しか置かないので、サーバから漏れても悪用しにくいことに触れている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>8-3 観察した脆弱性の分析</text></name>
+    <questiontext format="html"><text><![CDATA[<p>（実習）観察した脆弱性を1つ選び、データがどこから入り、どこで命令として解釈されたかと、その対策を説明せよ。</p>
+<p><em>実習で見た画面や SQL を、短く引用してもよい。</em></p>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>1</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>データが入った場所（入力欄、URL のパラメータ、Cookie など）を具体的に書いている</li><li>どこで命令として解釈されたかを書いている（SQL の組み立て、HTML に出力したときの script、シェル）</li><li>対策がその脆弱性に合っている（プレースホルダ、出力時のエスケープ、CSRF トークン・SameSite、シェルを通さず引数を分ける）</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>実際に観察した SQL や画面を示している</li><li>「データとコードの境界のあいまいさ」という共通の構造に結びつけている</li></ul>
+<p><em>セッションハイジャック・CSRF を選んだ場合は「命令として解釈」の形と少しずれる。何が盗まれ（何が勝手に送られ）、なぜサーバが本人と区別できなかったかと、その対策が書けていればよい。</em></p>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>選んだ脆弱性：</p><p>データが入った場所：</p><p>命令として解釈された場所：</p><p>対策：</p>]]></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>8-4 プロンプトインジェクションと SQL インジェクション</text></name>
+    <questiontext format="html"><text><![CDATA[<p>プロンプトインジェクションと SQL インジェクションに共通する構造を述べよ。また、前者の対策が「被害の限定」になる理由を説明せよ。</p>
+]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点：要点をすべて押さえている。1点：要点の一部。0点：未回答、または問いに答えていない。「あるとよい点」が書けていれば、要点が1つ欠けていても満点にしてよい。</p>
+<p><strong>要点</strong></p>
+<ul><li>共通の構造：データのつもりの入力が命令として解釈される（データとコードの境界があいまい）。SQL インジェクションでは SQL として、プロンプトインジェクションでは LLM が読んだメールや Web ページが指示として解釈される</li><li>SQL にはプレースホルダという確実な対策があるが、自然言語には「ここからはデータ」と確実に示す仕組みがないので、根本的には防げない</li><li>だから破られる前提で被害を限る（最小権限、取り消せない操作の前の承認点、信頼できない入力の隔離、記録と監査、サンドボックス）</li></ul>
+<p><strong>あるとよい点</strong></p>
+<ul><li>第7回の実習（承認点の設計）と結びつけている</li></ul>]]></text></graderinfo>
+    <responsetemplate format="html"><text></text></responsetemplate>
+  </question>
+  <question type="essay">
+    <name><text>第8回 ポートフォリオ</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>今回の問い</strong>　顔の見えない相手を、どう信用するのか。AI に何を任せてよいのか。</p>
+<p>次の2点を書く。あわせて200文字以上。</p>
+<ol><li>今回の問いに、自分の言葉で答える。講義の言い回しをなぞるのではなく、自分の言葉に置き換えて書く。</li>
+<li>分からなかったこと。「分からなかった」と書いて減点することはない。どこで詰まったかを書く。</li></ol>]]></text></questiontext>
+    <generalfeedback format="html"><text></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <responseformat>editor</responseformat>
+    <responserequired>1</responserequired>
+    <responsefieldlines>12</responsefieldlines>
+    <minwordlimit></minwordlimit>
+    <maxwordlimit></maxwordlimit>
+    <attachments>0</attachments>
+    <attachmentsrequired>0</attachmentsrequired>
+    <maxbytes>0</maxbytes>
+    <filetypeslist></filetypeslist>
+    <graderinfo format="html"><text><![CDATA[<p><strong>採点の目安</strong>（2点）　2点が揃って200文字以上なら2点。片方だけ、または短すぎるときは1点。「分からなかったこと」の中身で減点しない。</p>
+<p>「分からなかったこと」は次の回の冒頭で取り上げる材料にする。</p>]]></text></graderinfo>
+    <responsetemplate format="html"><text><![CDATA[<p>1. 今回の問いへの答え：</p><p></p><p>2. 分からなかったこと：</p>]]></text></responsetemplate>
+  </question>
+</quiz>

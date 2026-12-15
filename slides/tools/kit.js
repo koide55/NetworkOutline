@@ -32,6 +32,9 @@ const M = 0.75, CW = 11.8;       // 左余白と本文幅
 // --- 文字があふれないかの見積もり -----------------------------------
 // 実際に描くまで分からないのが本当だが、明らかな溢れはここで捕まえる。
 const warnings = [];
+// 演習のページの下に出す提出先の一言。decks の exercisesNote で回ごとに差し替えられる
+const submitNote = (sp) => sp.exercisesNote || `解答は Moodle の小テスト「第${sp.no}回 演習」に、ポートフォリオと一緒に書いて出す。締切は1週間後。`;
+
 function fit(text, w, h, size, where) {
   if (!text) return;
   const s = String(text);
@@ -301,6 +304,7 @@ class Deck {
       });
       fit(t, 10.6, gap - 0.16, 14, `第${sp.no}回 演習 ${num}`);
     });
+    this.note(s, submitNote(sp), 1.85 + n * gap + 0.05);
   }
 
   summarySlide() {

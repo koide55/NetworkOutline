@@ -22,6 +22,9 @@ const para = (t) => esc(t).split('\n').map((l) => l.trimEnd()).join('  \n').repl
 // 表のセルでは改行を <br> に、縦棒を逃がす
 const cell = (t) => esc(t).replace(/\|/g, '\\|').replace(/\n/g, '<br>');
 
+// 演習のページの下に出す提出先の一言。decks の exercisesNote で回ごとに差し替えられる
+const submitNote = (sp) => sp.exercisesNote || `解答は Moodle の小テスト「第${sp.no}回 演習」に、ポートフォリオと一緒に書いて出す。締切は1週間後。`;
+
 function table(rows) {
   const [head, ...body] = rows;
   const line = (r) => `| ${r.map(cell).join(' | ')} |`;
@@ -124,7 +127,7 @@ function build(sp) {
   sp.slides.forEach((sl) => slides.push(render(sl)));
   // 演習
   if (sp.exercises && sp.exercises.length) {
-    slides.push(['## 演習', sp.exercises.map(([n, t]) => `- **${n}**　${esc(t)}`).join('\n')].join('\n\n'));
+    slides.push(['## 演習', sp.exercises.map(([n, t]) => `- **${n}**　${esc(t)}`).join('\n'), esc(submitNote(sp))].join('\n\n'));
   }
   // まとめ
   slides.push(['## まとめ', table([['', ''], ...sp.summary]).replace(/^\|  \|  \|\n\| --- \| --- \|\n/, '| 項目 | 要点 |\n| --- | --- |\n'),
